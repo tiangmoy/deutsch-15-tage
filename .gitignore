@@ -1,0 +1,6 @@
+audio/raw/
+tools/
+shots/
+CHANGE-REQUEST.md
+*.log
+__pycache__/
